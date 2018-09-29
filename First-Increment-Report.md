@@ -25,6 +25,8 @@ Moreover, to have a better idea, here is the four different views of the FixItUp
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/FixitUp_architectureDiagram.png) 
 
+
+
 **Sequence Diagram:**
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/fixit%20(1).png?raw=true)
