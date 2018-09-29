@@ -99,26 +99,28 @@ Our project is up-to-date with our GitHub as far as the most stable release is c
 _Description:_
 There are 8 main issues that we have completed for this increment: 
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture1.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture0.PNG)
 
 _Responsiblity:_
 
 * Database Architecture, Design, and Setup: Duy and Sireesha: 5 hours
 * Code Design and Implementation: Duy, Sireesha, Karthik - 15 hours
 * Diagrams:
-* *- Class and Use case Diagrams: Karthik - 5 hours
-* *- Sequence and Architecture Diagrams: Rishita - 5 hours
+  - Class and Use case Diagrams: Karthik - 5 hours
+  - Sequence and Architecture Diagrams: Rishita - 5 hours
 * Wiki, Documentation, and Report: Duy - 4 hours
+
 **Work to be Completed :** 
+
 For increment 2: We will expand our scope to:
 
 * Populate and retrieve data in Firebase database
 * Provide homepages for both customer and technicians:
-* * - For Customer: search bar, technician information, rating, and request a service
-* * - For Technician: home page, update information, update status, and current request queue.
+    - For Customer: search bar, technician information, rating, and request a service
+    - For Technician: home page, update information, update status, and current request queue.
 * Provide a map of current location for both customers and technicians:
-* * - Customers will be able to see their current location,
-* * - Technicians will be able to see their location.
+    - Customers will be able to see their current location,
+    - Technicians will be able to see their location.
 
 **NOTE: For increment 2: Customers and Technicians may not be able to see each other's location yet. **
 
