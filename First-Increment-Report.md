@@ -116,7 +116,7 @@ There are 8 main issues that we have completed for this increment:
 _Responsiblity:_
 
 * Database Architecture, Design, and Setup: Duy and Sireesha: 5 hours
-* Code Design and Implementation: Duy, Sireesha, Karthik - 15 hours
+* Code Design and Implementation: Duy, Sireesha, Karthik, Rishitha - 15 hours
 * Diagrams:
   - Class and Use case Diagrams: Karthik - 5 hours
   - Sequence and Architecture Diagrams: Rishita - 5 hours
