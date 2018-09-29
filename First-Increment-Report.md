@@ -22,7 +22,9 @@ Technicians, on the other hand, would see what services have been requested (in 
 Moreover, to have a better idea, here is the four different views of the FixItUp Application:
 
 **Architecture Diagram:**
- 
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/FixitUp_architectureDiagram.png) 
+
 **Sequence Diagram:**
 
 **Class Diagram:**
