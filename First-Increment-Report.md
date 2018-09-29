@@ -33,6 +33,8 @@ Moreover, to have a better idea, here is the four different views of the FixItUp
 
 **Use case Diagram:**
 
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/fixit.png?raw=true)
+
 ## Testing:
 
 Unit Testing is not implemented for this increment due to time constraint and the unfamiliarity with the JUnit testing tool. Nonetheless, the team members did a lot of debugging to make sure that the core functions are executing properly without side effects.
