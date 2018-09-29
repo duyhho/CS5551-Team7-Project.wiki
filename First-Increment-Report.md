@@ -23,13 +23,13 @@ Moreover, to have a better idea, here is the four different views of the FixItUp
 
 **Architecture Diagram:**
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/FixitUp_architectureDiagram.png) 
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/FixitUp_architectureDiagram.png) 
 
 **Sequence Diagram:**
 
 **Class Diagram:**
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/FixitUpApp.png)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201//FixitUpApp.png)
 
 **Use case Diagram:**
 
@@ -57,31 +57,31 @@ At the end of this increment, we have accomplished designing the paths for custo
 ### Screenshots:
 _This is the Firebase authentication in the TechnicianLoginActivity. The authentication is executed directly through the FirebaseAuth and FirebaseAuthListener. When it returns user's valid info (or invalid), we will direct the user to the right activity_
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture2.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture2.PNG)
 
 _This will be triggered when user clicks the registration button. Afterwards, the user will be able to enter the credentials which will then be validated against the Firebase authentication directory. If not exists, it will add the user id to the database._
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture3.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture3.PNG)
 
 _The same logic happens in Login mechanism. However, for Login, we don't need to do anything if login is successful because FirebaseAuthListener will take care of valid info/state change._
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture4.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture4.PNG)
 
 _This is the landing page of the app where the user will be able to identify himself/herself as a customer or a technician. Upon clicking the buttons, they will be directed to the right path/activity/login pages._
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture5.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture5.PNG)
 
 _To simplify the process of pushing and adding information to Firebase Database for storage, we packaged our users' info in a class which contains various attributes/fields so that the whole object can be delivered._
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture6.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture6.PNG)
 
 _To further continue the logic of the previous screenshot, this activity will be used to process the input from user, package it into a TechnicianDetails object, and pass it to the database. As of now, the ID is not consistent because the ID that the user initially logins is stored in a different key than the ID that is packaged here. It should be the same. This will be fixed in Increment 2_
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture7.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture7.PNG)
 
 _This is how the User IDs are stored in the FireBase real-time database. Whenever there is a registration, it will automatically update with the user id and their relative detailed information package._
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture8.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture8.PNG)
 
 
 ## Deployment: 
@@ -99,7 +99,7 @@ Our project is up-to-date with our GitHub as far as the most stable release is c
 _Description:_
 There are 8 main issues that we have completed for this increment: 
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture0.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture0.PNG)
 
 _Responsiblity:_
 
@@ -124,7 +124,7 @@ For increment 2: We will expand our scope to:
 
 **NOTE: For increment 2: Customers and Technicians may not be able to see each other's location yet. **
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Capture9.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/Capture9.PNG)
 
  
 ## Bibliography
