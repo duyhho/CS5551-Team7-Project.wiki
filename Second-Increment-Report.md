@@ -360,6 +360,9 @@ A List of type string is used to store the details of a technician and an adapte
  
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomejava.PNG)
 
+### Output
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerHome.png)
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/Technicianregistervalidations.png)
 
