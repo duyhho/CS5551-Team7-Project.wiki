@@ -325,6 +325,14 @@ For increment 2: We will expand our scope to:
 [Google Maps Tutorial](https://www.javatips.net/api/LOST-master/lost/src/main/java/com/mapzen/android/lost/api/LocationCallback.java)
 
 [Android Resources](https://developer.android.com/reference/android/content/res/Resources)
+
+
+[Added by Sireesha]
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomejava.PNG)
+
+
+[Added by Sireesha]
+
  
  
  
