@@ -201,8 +201,7 @@ Moreover, to have a better idea, here is the four different views of the FixItUp
 
 **Architecture Diagram:**
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/FixitUp_architectureDiagram.png) 
-
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/architecturediagram.png)
 
 
 **Sequence Diagram:**
@@ -243,6 +242,27 @@ For both purposes, we are using the provided service from Google Firebase to do 
 We include the firebase implementation in the gradle in order for Firebase source code and modules to work in Android Studio. Afterwards, we created two buttons, each for customers and technicians. If the user is a customer, then he/she would click on that and it will direct to another customer-related activity such as customerlogin activity. The same process applies to the technicians. 
 
 At the end of this increment, we have accomplished designing the paths for customers and technicians by not mixing them together and use identity validation. Instead, we let them diverge to their own activities. The same strategy is used in the Firebase database by creating 2 separate columns such as "Technicians" and "Customers" under "Users" column to explicitly distinguish between customers and technicians. 
+
+### UI Implementation
+
+We have created a custom logo for both technician and customer for the homepage
+We have added a dimen resource file and style.xml file in the values 
+
+Homepage
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/architecturediagram.png)
+
+Login page for customer and technician
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/loginpageUI.PNG)
+
+Customer Registration
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/customerregistrationUI.PNG)
+
+Technician Registration
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/technicianregisterUI.PNG)
   
 ### Screenshots:
 _This is the Firebase authentication in the TechnicianLoginActivity. The authentication is executed directly through the FirebaseAuth and FirebaseAuthListener. When it returns user's valid info (or invalid), we will direct the user to the right activity_
