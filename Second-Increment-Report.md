@@ -328,7 +328,17 @@ For increment 2: We will expand our scope to:
 
 
 [Added by Sireesha]
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomexml.PNG)
+
+
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomejava.PNG)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/Technicianregistervalidations.png)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/TechnicianLogin%20Validations.png)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerLogin.png)
 
 
 [Added by Sireesha]
