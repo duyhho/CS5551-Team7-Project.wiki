@@ -348,6 +348,11 @@ For increment 2: We will expand our scope to:
 
 
 [Added by Sireesha]
+
+A Registered Customer log in using credentials.
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerLogin.png)
+
 Whenever a Customer logs in he will be redirected to a home page where it displays all the technicians details in a list view as of now. 
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomexml.PNG)
@@ -362,22 +367,27 @@ A List of type string is used to store the details of a technician and an adapte
 
 ### Output
 
+Displays the list of technicians in customer page
+
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerHome.png)
 
+Validating Technician Login credentials, email using Patterns.EMAIL_ADDRESS.matcher() method and for password by restricting the length and also validating for empty values.
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianloginjava.PNG)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianregistrationjava.PNG)
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/Technicianregistervalidations.png)
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicanregistervalidation1.png)
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/TechnicianLogin%20Validations.png)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerLogin.png)
 
 
 
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianloginjava.PNG)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianregistrationjava.PNG)
+
 
 [Added by Sireesha]
 
