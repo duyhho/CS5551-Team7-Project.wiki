@@ -250,7 +250,7 @@ We have added a dimen resource file and style.xml file in the values
 
 Homepage
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/architecturediagram.png)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/homepageUI.PNG)
 
 Login page for customer and technician
 
