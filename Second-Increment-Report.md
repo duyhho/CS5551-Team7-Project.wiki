@@ -375,12 +375,20 @@ Validating Technician Login credentials, email using Patterns.EMAIL_ADDRESS.matc
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianloginjava.PNG)
 
+Output
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/TechnicianLogin%20Validations.png)
+
+For Technician registration we have entries like name,contact, zipcode for which we have validated for null values and length.
+
+### Output
+ 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianregistrationjava.PNG)
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/Technicianregistervalidations.png)
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicanregistervalidation1.png)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/TechnicianLogin%20Validations.png)
+
 
 
 
