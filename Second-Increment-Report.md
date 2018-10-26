@@ -336,10 +336,18 @@ For increment 2: We will expand our scope to:
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/Technicianregistervalidations.png)
 
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicanregistervalidation1.png)
+
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/TechnicianLogin%20Validations.png)
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerLogin.png)
 
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/listlayoutxml.PNG)
+
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianloginjava.PNG)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianregistrationjava.PNG)
 
 [Added by Sireesha]
 
