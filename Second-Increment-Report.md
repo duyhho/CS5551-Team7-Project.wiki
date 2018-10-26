@@ -328,11 +328,18 @@ For increment 2: We will expand our scope to:
 
 
 [Added by Sireesha]
+Whenever a Customer logs in he will be redirected to a home page where it displays all the technicians details in a list view as of now. 
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomexml.PNG)
 
+A Layout is created for the list view.
 
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/listlayoutxml.PNG)
+
+A List of type string is used to store the details of a technician and an adapter is used is display this list in customer home using list view layout. Whenever a customer logs in we are iterating through each technician using for each DataSnapshot and onDataChange method and stores objects in list by add method. By setAdapter method we display themin CustomerHome page.
+ 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/customerhomejava.PNG)
+
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/Technicianregistervalidations.png)
 
@@ -342,7 +349,7 @@ For increment 2: We will expand our scope to:
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerLogin.png)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/listlayoutxml.PNG)
+
 
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicianloginjava.PNG)
