@@ -32,6 +32,7 @@ Technology has transformed our lives tremendously. When we are in need to fix a 
 •	Contact details: a webpage or info page for the technician, if available.
 
 
+
 # First Increment Report
 
 ## Existing Services/ REST API
@@ -40,7 +41,16 @@ Up to the end of this increment, we are not implementing any REST API (APIs that
 - Google Firebase: as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using FireBaseAuth
 - Google Maps for Android SDK: acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
 
+## Project Plan (Revised as of increment 2):
 
+Burndown Chart :
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture10.PNG)
+
+
+Velocity Chart:
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture11.PNG)
 ## Detail Design of Features
 As a result, Increment 1 does not promise to show a lot of tangible features and output due to lack of team communication at initial stages and a need for more efficient workflow. Also, we spent a lot of time discussing design, version control, workflow among team members for future long-term development. 
 
