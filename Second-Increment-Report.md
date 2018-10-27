@@ -351,8 +351,6 @@ For increment 2: We will expand our scope to:
 [Logo design](www.freelogodesign.org)
 
 
-[Added by Sireesha]
-
 A Registered Customer log in using credentials.
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/CustomerLogin.png)
@@ -393,16 +391,6 @@ For Technician registration we have entries like name,contact, zipcode for which
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/keesara/Documentation/increment%202/technicanregistervalidation1.png)
 
-
-
-
-
-
-
-
-
-
-[Added by Sireesha]
 
  
  
