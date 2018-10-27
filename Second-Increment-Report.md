@@ -33,14 +33,14 @@ Technology has transformed our lives tremendously. When we are in need to fix a 
 
 ## PROJECT PLAN (Revised as of increment 2):
 
-Burndown Chart :
-
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture10.PNG)
-
-
-Velocity Chart:
+### Burndown Chart :
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture11.PNG)
+
+
+### Velocity Chart:
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture12.PNG)
 
 ***
 
@@ -66,8 +66,6 @@ Moreover, to have a better idea, here is the four different views of the FixItUp
 **Architecture Diagram:**
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/FixitUp_architectureDiagram.png) 
-
-
 
 **Sequence Diagram:**
 
