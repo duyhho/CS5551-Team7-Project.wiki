@@ -220,16 +220,12 @@ The form of Application we are building is native application.
 Android
 ### Tool: 
 Android Studio version 3.1.x
+For UI layout improvement:
 
 We have created a custom logo for both technician and customer for the homepage
 We have added a dimen resource file and style.xml file in the values and added the images and background.xml files for choosing the background.
 
 
-
-Technician Registration
-
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/technicianregisterUI.PNG)
-  
 getLocationRequest() is responsible for determining the frequency of updating the real-time location. For FixitUp, we set it to be around 4000 milliseconds, or 4 seconds to be the average. The fastest it can update is 2 seconds.
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture.PNG)
@@ -266,12 +262,11 @@ stopTrackingLocation() is called when the application is paused or closed.
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture7.PNG)
 
 
-
 ## Deployment: 
 
 Our project is up-to-date with our GitHub as far as the most stable release is concerned. Other ongoing development and features need to be further tested, analyzed, and discussed. They are not yet published and are intended to be released in the upcoming increments.
 
-[GitHub Repository URL](https://github.com/benamreview/CS5551-Team7-Project/)
+[GitHub Repository URL](https://github.com/benamreview/CS5551-Team7-Project/tree/master/SourceCode/FixItUpApp)
 
 [Wiki Link](https://github.com/benamreview/CS5551-Team7-Project/wiki/)
 
@@ -287,9 +282,14 @@ Customer Registration
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/customerregistrationUI.PNG)
 
+Technician Registration
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/technicianregisterUI.PNG)
+
 Demo of Map Feature 2 (Request button is pressed)
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture9.PNG)
+
 Firebase Database’s stored latitude and longitude. Technician’s stored location will be deleted as soon as he leaves the application so that the location is always fresh and updated.
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture10.PNG)
@@ -320,6 +320,8 @@ Contributions:
 
 **Work to be Completed :** 
 
+Description:
+
 * Home page improvement for Customers and Technicians
 * Rating and Feedback
 * Request the closest technician
@@ -332,6 +334,7 @@ Contributions:
 * Unit Testing
 
 Responsibility:
+
 * Duy: Home page improvement for Customers and Technicians, Request the closest technician, Server setup
 * Karthik: UI improvement and interaction
 * Sireesha: Waiting time, Queue, Pricing and charges
@@ -340,7 +343,9 @@ Responsibility:
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture15.PNG)
 
-Issues and Concerns: Since the increment 2 was packed with other deadlines, milestones, and exams, we were not able to implement all the issues in the backlog successfully in terms of vertical implementation, we did manage to set up the backbone horizontally so that more features can be expanded upon that skeleton. One big improvement of this increment is that we were able to use version control more efficiently so that all members in the team could contribute more evenly, leading to more features being added along the way. Increment 3 will be obviously heavy and dense of features and functionality left to accomplish. However, as deadlines and other assignments lessen, we believe we will be able to implement the rest of the project’s core features successfully.
+Issues and Concerns: 
+
+Since the increment 2 was packed with other deadlines, milestones, and exams, we were not able to implement all the issues in the backlog successfully in terms of vertical implementation, we did manage to set up the backbone horizontally so that more features can be expanded upon that skeleton. One big improvement of this increment is that we were able to use version control more efficiently so that all members in the team could contribute more evenly, leading to more features being added along the way. Increment 3 will be obviously heavy and dense of features and functionality left to accomplish. However, as deadlines and other assignments lessen, we believe we will be able to implement the rest of the project’s core features successfully.
 
 
 
