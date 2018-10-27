@@ -31,17 +31,7 @@ Technology has transformed our lives tremendously. When we are in need to fix a 
 •	Waiting time: Shows the current waiting time of a user for a particular service. Should be updated in real time.
 •	Contact details: a webpage or info page for the technician, if available.
 
-
-
-# First Increment Report
-
-## Existing Services/ REST API
-
-Up to the end of this increment, we are not implementing any REST API (APIs that use get and parameters to retrieve information such as Weather Underground and Nutritionix). However, we are using:
-- Google Firebase: as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using FireBaseAuth
-- Google Maps for Android SDK: acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
-
-## Project Plan (Revised as of increment 2):
+## PROJECT PLAN (Revised as of increment 2):
 
 Burndown Chart :
 
@@ -51,6 +41,17 @@ Burndown Chart :
 Velocity Chart:
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture11.PNG)
+
+***
+
+# First Increment Report
+
+## Existing Services/ REST API
+
+Up to the end of this increment, we are not implementing any REST API (APIs that use get and parameters to retrieve information such as Weather Underground and Nutritionix). However, we are using:
+- Google Firebase: as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using FireBaseAuth
+- Google Maps for Android SDK: acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
+
 ## Detail Design of Features
 As a result, Increment 1 does not promise to show a lot of tangible features and output due to lack of team communication at initial stages and a need for more efficient workflow. Also, we spent a lot of time discussing design, version control, workflow among team members for future long-term development. 
 
@@ -71,11 +72,6 @@ Moreover, to have a better idea, here is the four different views of the FixItUp
 **Sequence Diagram:**
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%201/fixit%20(1).png?raw=true)
-
-
-
-
-
 
 
 **Class Diagram:**
@@ -189,6 +185,7 @@ For increment 2: We will expand our scope to:
 
 [Android Resources](https://developer.android.com/reference/android/content/res/Resources)
 
+***
 
 # Second Increment Report
 
