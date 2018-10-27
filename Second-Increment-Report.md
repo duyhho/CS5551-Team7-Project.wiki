@@ -346,9 +346,9 @@ For increment 2: We will expand our scope to:
 
 [Android Resources](https://developer.android.com/reference/android/content/res/Resources)
 
-[Youtube Tutorial](www.youtube.com)
+[Youtube Tutorial](https://www.youtube.com)
 
-[Logo design](www.freelogodesign.org)
+[Logo design](https://www.freelogodesign.org)
 
 
 A Registered Customer log in using credentials.
