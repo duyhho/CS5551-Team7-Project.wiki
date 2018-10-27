@@ -246,7 +246,7 @@ At the end of this increment, we have accomplished designing the paths for custo
 ### UI Implementation
 
 We have created a custom logo for both technician and customer for the homepage
-We have added a dimen resource file and style.xml file in the values 
+We have added a dimen resource file and style.xml file in the values and added the images and background.xml files for choosing the background.
 
 Homepage
 
@@ -345,6 +345,10 @@ For increment 2: We will expand our scope to:
 [Google Maps Tutorial](https://www.javatips.net/api/LOST-master/lost/src/main/java/com/mapzen/android/lost/api/LocationCallback.java)
 
 [Android Resources](https://developer.android.com/reference/android/content/res/Resources)
+
+[Youtube Tutorial](www.youtube.com)
+
+[Logo design](www.freelogodesign.org)
 
 
 [Added by Sireesha]
