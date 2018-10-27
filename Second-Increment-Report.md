@@ -299,6 +299,22 @@ Firebase Database’s stored latitude and longitude. Technician’s stored locat
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture10.PNG)
 
+Customer Validation
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/customerregisteractivity.PNG?raw=true)
+
+Rating For a Technician
+
+Customer is given chance to rate the technician based on his performance. Once the rating is done, it is stored into the database and the average of all the ratings will be display for a particular Technician.
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/ratingactivity.PNG?raw=true)
+
+Demo of Rating
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/rating.PNG?raw=true)
+
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/rating2.PNG?raw=true)
 
 ## Project Management
 ### Implementation Status Report
