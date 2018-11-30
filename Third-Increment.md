@@ -1,10 +1,10 @@
 # **PROJECT TITLE : FIXITUPP ANDROID APP**
 ## **TEAM 7**
 ## **TEAM MEMBERS:**
-**## 1.	DUY HO**
-**## 2.	SIREESHA KESARA**
-**## 3.	RISHITHA BOBBA**
-**## 4.	KARTHEEK KATTA**
+## **1.DUY HO**
+## **2.SIREESHA KESARA**
+## **3.RISHITHA BOBBA**
+## **4.	KARTHEEK KATTA**
 PROJECT GOAL:
 To create an android app which acts as a platform to connect users (who needs help with household, auto, or mechanical services) with the actual technicians who are able to perform and provide those services.
 
