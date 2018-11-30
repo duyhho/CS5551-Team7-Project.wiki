@@ -24,5 +24,8 @@ Technology has transformed our lives tremendously. When we are in need to fix a 
 ### **Existing Services/ REST API**
 Up to the end of this increment, we are not implementing any REST API (APIs that use get and parameters to retrieve information such as Weather Underground and Nutritionix). However, we are using:
 
-**Google Firebase:** as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using **FireBaseAuth**
-Google Maps for Android SDK: acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
+**Google Firebase:** as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using FireBaseAuth.
+**Google Maps for Android SDK:** acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
+## **Second Increment Report**
+Up to the end of this increment, we have done validations for Login and Registration activities for customers/technicians.
+And done some UI modifications to the application. And whenever a customer logs in and it takes to the customer home page where it displays the list of technicians that are available database.
