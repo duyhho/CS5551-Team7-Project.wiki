@@ -341,3 +341,22 @@ Responsibility:
 
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment%202/Capture15.PNG)
+## **Third Increment Report**
+## Existing Services/ REST API
+Up to the end of this increment, we are not implementing any REST API (APIs that use get and parameters to retrieve information such as Weather Underground and Nutritionix). However, we are using:
+- Google Firebase: as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using FireBaseAuth
+- Google Maps for Android SDK: acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
+- GeoFire: Updates real-time location of customers/technicians to Firebase Database and queries the storage of locations based on distance range and requested location of customer.
+Up to the end of this increment we have made changes to the customer home page which now displays the technicians with the searched specialization and enables the customer to order the technician. 
+Using GeoFire requesting a technician nearby. And also implemented cancellation of orders.
+## Project Management
+### Implementation Status Report
+
+_Responsiblity:_
+
+* Duy: 
+* Karthik: 
+* Sireesha: Customer Home Page, Customer Orders Technician. 
+* Rishitha: 
+
+
