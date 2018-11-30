@@ -29,3 +29,20 @@ Up to the end of this increment, we are not implementing any REST API (APIs that
 ## **Second Increment Report**
 Up to the end of this increment, we have done validations for Login and Registration activities for customers/technicians.
 And done some UI modifications to the application. And whenever a customer logs in and it takes to the customer home page where it displays the list of technicians that are available database.
+## **Project Management**
+### **Implementation Status Report**
+Work Completed
+
+Description:
+
+Map Feature (realtime display, realtime update to database)
+Logout function
+UI layout improvement
+Registration data validation
+Database retrieval in Home page
+Responsiblity:
+
+Duy: Map Feature, Log out function, Version control
+Karthik: UI layout for all activities, Logo Design
+Sireesha: Database Retrieval, connection between Customer and Technician activity.
+Rishitha: Customer data validation
