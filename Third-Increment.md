@@ -20,3 +20,9 @@ Technology has transformed our lives tremendously. When we are in need to fix a 
 ## **SYSTEM FEATURES:**
 •	Searching and selecting: Users can search for what they need help with and who they wish to contact first •	Payment: Users can choose to pay provider up front if there is already a price. • Reviews and ratings: after each service session, the user will be able to rate the technician based on their satisfaction level.
 •	Maps: if user allows current location tracking, he/she will be able to view nearby technicians on Google Maps. Otherwise, the user can enter a zip code instead. •	Text: basic communication to the technicians. This does not guarantee reply since the technician may be working elsewhere. •	Waiting time: Shows the current waiting time of a user for a particular service. Should be updated in real time. •	Contact details: a webpage or info page for the technician, if available.
+## **First Increment Report**
+### **Existing Services/ REST API**
+Up to the end of this increment, we are not implementing any REST API (APIs that use get and parameters to retrieve information such as Weather Underground and Nutritionix). However, we are using:
+
+**Google Firebase:** as cloud database/storage, and cloud authentication using User Email/ Password. This eliminates the constraints of validating against the database and Firebase has a built-in verification method for itself using **FireBaseAuth**
+Google Maps for Android SDK: acts to show users where they are currently located and other technicians' current location as well. This will be useful as it gives the customers/technicians a better picture of waiting time/remaining distance from one another.
