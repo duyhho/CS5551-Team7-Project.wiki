@@ -29,6 +29,7 @@ Up to the end of this increment, we are not implementing any REST API (APIs that
 ## **Second Increment Report**
 Up to the end of this increment, we have done validations for Login and Registration activities for customers/technicians.
 And done some UI modifications to the application. And whenever a customer logs in and it takes to the customer home page where it displays the list of technicians that are available database.
+GeoFire: Updates real-time location of customers/technicians to Firebase Database and queries the storage of locations based on distance range and requested location of customer.
 ## **Project Management**
 ### **Implementation Status Report**
 Work Completed
