@@ -480,7 +480,18 @@ Estimated number of hours: 50
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture25.PNG)
 
+## Bibliography
+[Firebase Tutorial](https://firebase.google.com/docs/android/setup?authuser=0)
+
+[Android Tutorial](www.simcoder.com)
+
+[Google Maps Tutorial](https://www.javatips.net/api/LOST-master/lost/src/main/java/com/mapzen/android/lost/api/LocationCallback.java)
+
+[Android Resources](https://developer.android.com/reference/android/content/res/Resources)
+
+
 //added by sireesha
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG)
+
 
 
