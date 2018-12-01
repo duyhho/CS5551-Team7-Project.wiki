@@ -490,7 +490,7 @@ Upon successful search there will be a list of technicians provided and upon cli
 _Responsiblity:_
 
 * Duy: Location binding between Customers/Technicians, Completed order and session binding (cancel, started, completed), user’s profile image, Customer and Technician ratings, Restructured app logic, layout, and flow.
-* Karthik: 
+* Karthik: NavBar implementation and UI
 * Sireesha: Search function for customer, Customer Home Page, Customer Orders Technician. 
 * Rishitha: 
 Estimated number of hours: 50
