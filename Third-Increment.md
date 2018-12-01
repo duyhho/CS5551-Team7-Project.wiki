@@ -464,11 +464,26 @@ Technician and Customer: Session ending notification
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture23.PNG)
 
 //added by sireesha
+### **CustomerHome Page**
+Whenever a Customer logs in he will be directed to the home page and will be able to search for technicians wrt their specialization. This is accomplished by querying the database.
+
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG)
+
+### **Output**
+
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(1).png)
+
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(2).png)
+
+### **CustomerProfile Page**
+
+Upon successful search there will be a list of technicians provided and upon clicking the technician it will redirect to the profile page where it displays the selected technician and will be able to request that particular technician.
+ 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile.PNG)
+
+### **Output**
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile%20(2).png)
+
 ## Project Management
 ### Implementation Status Report
 
