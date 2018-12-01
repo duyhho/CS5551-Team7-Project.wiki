@@ -359,4 +359,15 @@ _Responsiblity:_
 * Sireesha: Customer Home Page, Customer Orders Technician. 
 * Rishitha: 
 
+//Added by Sireesha
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(1).png)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(2).png)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile.PNG)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile%20(2).png)
+
 
