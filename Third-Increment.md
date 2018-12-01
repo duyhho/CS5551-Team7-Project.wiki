@@ -463,6 +463,13 @@ Technician and Customer: Session ending notification
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture23.PNG)
 
+//added by sireesha
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG)
+
+![](//added by sireesha ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG))
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(2).png)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile%20(2).png)
 ## Project Management
 ### Implementation Status Report
 
@@ -480,8 +487,6 @@ Estimated number of hours: 50
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture25.PNG)
 
-//added by sireesha
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG)
 
 
 ## Bibliography
