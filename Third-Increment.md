@@ -401,7 +401,7 @@ Distance notification whether a technician or customer is nearby
 
 This function is placed in the customermapactivity where the activity is constantly looking for changes in the customer table to see if the technician has started the session or not. If yes, the orderID will be available afterwards
 
-![]https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture10.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture10.PNG)
 
 Notification on the TechnicianMapActivity that is invisible in the beginning and only shows when technician arrives at the repair location. Used to display a button for technician to start the session
 
@@ -424,7 +424,7 @@ Our project is up-to-date with our GitHub as far as the most stable release is c
 
 Customer and Technician Home Page’s layout
 
-![]https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture14.PNG)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture14.PNG)
 
 Customer Map Activity (default)
 
