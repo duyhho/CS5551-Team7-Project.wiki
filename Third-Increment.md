@@ -484,6 +484,17 @@ Upon successful search there will be a list of technicians provided and upon cli
 ### **Output**
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile%20(2).png)
 
+
+### Rating
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/Capture.PNG?raw=true)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/Capture1.PNG?raw=true)
+
+
+### Output
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/Screenshot%20(32).png?raw=true)
+
 ## Project Management
 ### Implementation Status Report
 
@@ -492,7 +503,8 @@ _Responsiblity:_
 * Duy: Location binding between Customers/Technicians, Completed order and session binding (cancel, started, completed), user’s profile image, Customer and Technician ratings, Restructured app logic, layout, and flow.
 * Karthik: NavBar implementation and UI
 * Sireesha: Search function for customer, Customer Home Page, Customer Orders Technician. 
-* Rishitha: 
+* Rishitha: Rating and feedback, storing in the database
+
 Estimated number of hours: 50
 
 
