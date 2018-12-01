@@ -349,25 +349,135 @@ Up to the end of this increment, we are not implementing any REST API (APIs that
 - GeoFire: Updates real-time location of customers/technicians to Firebase Database and queries the storage of locations based on distance range and requested location of customer.
 Up to the end of this increment we have made changes to the customer home page which now displays the technicians with the searched specialization and enables the customer to order the technician. 
 Using GeoFire requesting a technician nearby. And also implemented cancellation of orders.
+## Implementation: 
+
+The form of Application we are building is native application.
+### Platform: 
+Android
+### Tool: 
+Android Studio version 3.1.x
+For UI layout improvement:
+
+CustomerDetails page wit hname, contact, zipcode, and email. This object will be used to push to the Firebase database
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture.PNG)
+
+Search function is implemented with A listview and an adapter that converts the object retrieved from the Firebase to a TechnicianDetails object to be displayed as a list on the Customer Home page
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture1.PNG)
+
+3 new features that have been added, including Setting buttons (for changing display and personal information), Logout to end the current user session, and Profile Image for displaying the user’s image from photos or gallery
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture2.PNG)
+
+Implementation of code that sets the profile image. Image is stored as bitmap and compressed to JPEG and uploaded to Firebase Storage which will then later store the image and provide a URL in the Firebase Database
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture3.PNG)
+
+The Old Customer Login activity has been split into CustomerLoginActivity, CustomerLoginScreenActivity, and CustomerSignUp activity for better separation of concerns.
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture4.PNG)
+
+
+The implementation of the rating bar and its corresponding translation of number of stars to text
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture5.PNG)
+
+Implementation of feedback: feedback is not stored to Firebase yet, but the rating will be stored under the profile of the respective Technician/Customer
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture6.PNG)
+
+Dialog box that warns the user that information will be changed permanently.
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture7.PNG)
+
+Order object that contains the TechnicianID, customerID, and status
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture8.PNG)
+
+Distance notification whether a technician or customer is nearby
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture9.PNG)
+
+This function is placed in the customermapactivity where the activity is constantly looking for changes in the customer table to see if the technician has started the session or not. If yes, the orderID will be available afterwards
+
+![]https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture10.PNG)
+
+Notification on the TechnicianMapActivity that is invisible in the beginning and only shows when technician arrives at the repair location. Used to display a button for technician to start the session
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture12.PNG)
+
+Send feedback to the Customers table of the Firebase database
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture13.PNG)
+
+
+
+
+## Deployment: 
+
+Our project is up-to-date with our GitHub as far as the most stable release is concerned. Other ongoing development and features need to be further tested, analyzed, and discussed. They are not yet published and are intended to be released in the upcoming increments.
+
+[GitHub Repository URL](https://github.com/benamreview/CS5551-Team7-Project/tree/master/SourceCode/FixItUpApp)
+
+[Wiki Link](https://github.com/benamreview/CS5551-Team7-Project/wiki/)
+
+Customer and Technician Home Page’s layout
+
+![]https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture14.PNG)
+
+Customer Map Activity (default)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture15.PNG)
+
+Technician Settings Activity 
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture16.PNG)
+
+Technician and Customer Rating Activity
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture17.PNG)
+
+Customer: Fetching Location of Technician (displayed after clicking Request a Technician)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture18.PNG)
+
+Customer: Tracking Location of Technician (after a technician has been matched)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture19.PNG)
+
+Technician:  tracking location of Customer (when arrived)
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture20.PNG)
+
+
+Technician and Customer: active session
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture21.PNG)
+
+Technician: session ending’s warning
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture22.PNG)
+
+Technician and Customer: Session ending notification
+
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture23.PNG)
+
 ## Project Management
 ### Implementation Status Report
 
 _Responsiblity:_
 
-* Duy: 
+* Duy: Location binding between Customers/Technicians, Completed order and session binding (cancel, started, completed), user’s profile image, Customer and Technician ratings, Restructured app logic, layout, and flow.
 * Karthik: 
-* Sireesha: Customer Home Page, Customer Orders Technician. 
+* Sireesha: Search function for customer, Customer Home Page, Customer Orders Technician. 
 * Rishitha: 
+Estimated number of hours: 50
 
-//Added by Sireesha
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhome.PNG)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(1).png)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture24.PNG)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerhomeoutput%20(2).png)
 
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile.PNG)
-
-![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/increment3/customerprofile%20(2).png)
+![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture25.PNG)
 
 
