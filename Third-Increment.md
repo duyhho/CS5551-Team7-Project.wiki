@@ -463,7 +463,7 @@ Technician and Customer: Session ending notification
 
 ![](https://github.com/benamreview/CS5551-Team7-Project/blob/master/Documentation/Increment%203/Capture23.PNG)
 
-//added by sireesha
+
 ### **CustomerHome Page**
 Whenever a Customer logs in he will be directed to the home page and will be able to search for technicians wrt their specialization. This is accomplished by querying the database.
 
